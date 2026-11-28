@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+    <main class="game-container">
+
+        <header>
+            <h1>✊ Rock Paper Scissors</h1>
+            <p>Challenge the computer and become the champion!</p>
+        </header>
+
+        <section class="scoreboard">
+            <div class="score-card">
+                <span>👤 You</span>
+                <h2 id="player-score">0</h2>
+            </div>
+
+            <div class="score-card">
+                <span>🤖 Computer</span>
+                <h2 id="computer-score">0</h2>
+            </div>
+        </section>
+
+        <p class="round-counter" id="round-counter">
+            Round: 0
+        </p>
+
+        <section class="game-area">
+
+            <h2 id="game-status">Ready to Play?</h2>
+            <p id="message">Press Start Game to begin!</p>
+
+            <div class="choices">
+
+                <button class="choice" data-choice="Rock" disabled>
+                    🪨
+                    <span>Rock</span>
+                </button>
+
+                <button class="choice" data-choice="Paper" disabled>
+                    📄
+                    <span>Paper</span>
+                </button>
+
+                <button class="choice" data-choice="Scissors" disabled>
+                    ✂️
+                    <span>Scissors</span>
+                </button>
+
+            </div>
+
+            <div class="results">
+                <div>
+                    <span>Your choice</span>
+                    <h3 id="player-choice">-</h3>
+                </div>
+
+                <div>
+                    <span>Computer's choice</span>
+                    <h3 id="computer-choice">-</h3>
+                </div>
+            </div>
+
+        </section>
+
+        <div class="buttons">
+            <button id="start-btn" class="start-btn">
+                ▶ Start Game
+            </button>
+
+            <button id="restart-btn" class="restart-btn" disabled>
+                ↻ Restart
+            </button>
+        </div>
+
+        <footer>
+            <p>Good luck! Have fun playing 🎉</p>
+        </footer>
+
+    </main>
+<script src="challenges.js"></script>
+    
+</body>
+</html>
